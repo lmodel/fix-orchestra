@@ -10,8 +10,10 @@ sources:
     resource: SECURITY.md
 generated:
   by: process:ktl-librarian
-  at: "2026-11-05T19:53:42Z"
+  at: "2026-12-21T12:32:23Z"
 status: draft
+references:
+  - https://w3id.org/lmodel/fix-orchestra/knowledge/policies/ai-covenant
 ---
 
 # Security policy

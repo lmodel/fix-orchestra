@@ -12,12 +12,12 @@ sources:
   - resource: website/README.md
 generated:
   by: process:ktl-librarian
-  at: "2026-11-15T02:36:42Z"
+  at: "2026-12-21T12:32:23Z"
 status: draft
 ---
 
 # Documentation site
 
-The site redirects the retired mkdocs site's `/about` and `/elements` addresses to its own pages.[^site]
+The site redirects the retired mkdocs site's `/about` address to `docs/about.md`; its `/elements` redirect is commented out in `website/site.toml`, which instead maps `schema/*` to itself.[^site]
 
 [^site]: website/site.toml, the site's address, title and redirects

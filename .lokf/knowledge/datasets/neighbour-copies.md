@@ -11,8 +11,10 @@ sources:
     title: NEIGHBOURS and test_names_apart_from_neighbours
 generated:
   by: process:ktl-librarian
-  at: "2026-11-05T19:53:42Z"
+  at: "2026-12-21T12:32:23Z"
 status: draft
+about:
+  - https://w3id.org/lmodel/fix-orchestra/knowledge/datasets/adapt-copy
 ---
 
 # The neighbours' copies

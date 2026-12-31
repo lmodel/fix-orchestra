@@ -10,8 +10,11 @@ sources:
     resource: .github/workflows/lint-and-docs.yaml
 generated:
   by: process:ktl-librarian
-  at: "2026-11-05T19:53:42Z"
+  at: "2026-12-21T12:32:23Z"
 status: draft
+relatedTo:
+  - https://w3id.org/lmodel/fix-orchestra/knowledge/workflows/main
+  - https://w3id.org/lmodel/fix-orchestra/knowledge/workflows/knowledge-registrar
 ---
 
 # Lint and docs (lint-and-docs.yaml)

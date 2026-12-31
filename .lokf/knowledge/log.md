@@ -1,5 +1,14 @@
 # Change Log
 
+## 2026-12-21
+
+* **Changed**: added an `about` link from the neighbours' copies to the adapt copy, since the concept and `test_schema_rules.py`'s NEIGHBOURS check both exist to compare the two.
+* **Changed**: added a `references` link from the security policy to the AI covenant, since SECURITY.md's "Not covered" section points there for who vouches for the bundle's truth.
+* **Changed**: added a `references` link from the AI covenant to the licence and attribution policy, since AI_COVENANT.md's own words point to NOTICE for the terms.
+* **Changed**: added `relatedTo` links from knowledge sync to the other knowledge workflows, since the concept's own body says they move with it.
+* **Changed**: added `relatedTo` links from lint and docs to main and the knowledge registrar, since `lint-and-docs.yaml`'s own header names them as the checks it leaves to each other.
+* **Changed**: the `/elements` redirect from the retired mkdocs site is gone from `website/site.toml`; only the `/about` redirect and a `schema/*` self-mapping remain, so the concept now says that.
+
 ## 2026-11-15
 
 * **Changed**: sources and text follow the move of `.github/release` to `.release`.
